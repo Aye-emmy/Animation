@@ -1,0 +1,276 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.relative{
+    position: relative;
+}
+.absolute{
+    position: absolute;
+}
+
+#skye{
+    width: 1600px;
+    height: 300px;
+}
+
+#scene{
+    width: 1600px;
+    position: fixed;
+    top: 5px;
+    left: 0px;
+    z-index: 0;
+}
+
+#green{
+    padding: 10px;
+    background-color: #58f758;
+}
+
+.ash{
+    background-color: #313030;
+}
+#dash{
+    padding: 40px;
+}
+#road{
+    width: 1600px;
+    height: 190px;
+    border: 0px;
+}
+
+#woman{
+    position: fixed;
+    height: 130px;
+    top: 215px;
+    left: 0px;
+    animation: woman 15s linear 0.5s infinite;
+}
+
+@keyframes woman {
+    0%{
+        transform: translate(-20px,0px);
+    }
+    100%{
+        transform: translate(1700px, 0px);
+    }
+}
+
+#man{
+    position: fixed;
+    height: 130px;
+    top: 195px;
+    left: 0px;
+    animation: man 15s linear 0.5s infinite;
+}
+
+@keyframes man {
+    0%{
+        transform: translate(1600px,0px);
+    }
+    100%{
+        transform: translate(-150px, 0px);
+    }
+}
+
+#airplane{
+    position: fixed;
+    height: 120px;
+    top: 5px;
+    left: 0px;
+    animation: air 5s linear 0s infinite;
+}
+
+@keyframes air {
+    0%{
+        transform: translate(1650px,0px);
+    }
+    100%{
+        transform: translate(-500px, 0px);
+    }
+}
+
+#helicopter{
+    position: fixed;
+    height: 220px;
+    top: 20px;
+    left: 0px;
+    animation: air 6.5s linear 0s infinite;
+}
+
+/* @keyframes heli {
+    0%{
+        transform: translate(1650px,0px);
+    }
+    100%{
+        transform: translate(-200px, 0px);
+    }
+} */
+
+#taxi{
+    position: fixed;
+    height: 250px;
+    top: 240px;
+    left: 0px;
+    animation: air 8s linear 0s infinite;
+}
+
+/* @keyframes taxi {
+    0%{
+        transform: translate(1650px,0px);
+    }
+    100%{
+        transform: translate(-100px, 0px);
+    }
+} */
+
+#bike{
+    position: fixed;
+    height: 140px;
+    top: 280px;
+    left: 0px;
+    animation: air 7s linear 0s infinite;
+}
+
+/* @keyframes bike {
+    0%{
+        transform: translate(1650px,0px);
+    }
+    100%{
+        transform: translate(-900px, 0px);
+    }
+} */
+
+#van{
+    position: fixed;
+    height: 220px;
+    top: 340px;
+    left: 0px;
+    animation: air 10s linear 0s infinite;
+}
+
+/* @keyframes van {
+    0%{
+        transform: translate(1650px,0px);
+    }
+    100%{
+        transform: translate(-900px, 0px);
+    }
+} */
+
+#sport-car{
+    position: fixed;
+    height: 70px;
+    bottom: 135px;
+    left: 0px;
+    animation: taxi2 3s linear 0s infinite;
+}
+
+/* @keyframes sport {
+    0%{
+        transform: translate(-500px,0px);
+    }
+    100%{
+        transform: translate(1800px, 0px);
+    }
+} */
+
+#taxi2{
+    position: fixed;
+    height: 170px;
+    bottom: 0px;
+    left: 0px;
+    z-index: 10;
+    animation: taxi2 6s linear 0s infinite;
+}
+
+@keyframes taxi2 {
+    0%{
+        transform: translate(-500px,0px);
+    }
+    100%{
+        transform: translate(1800px, 0px);
+    }
+}
+
+#truck{
+    position: fixed;
+    height: 220px;
+    bottom: 0px;
+    left: 0px;
+    animation: taxi2 9s linear 0s infinite;
+}
+
+#bicycle-man{
+    position: fixed;
+    height: 100px;
+    bottom: 22px;
+    left: 0px;
+    z-index: 20;
+    animation: taxi2 12s linear 0s infinite;
+}
+
+#eagles{
+    position: fixed;
+    height: 150px;
+    top: 75px;
+    left: 500px;
+}
+
+#birds{
+    position: fixed;
+    height: 150px;
+    top: 30px;
+    right: 350px;
+}
+
+#lights1{
+    position: fixed;
+    height: 150px;
+    bottom: 250px;
+    right: 0px;
+}
+
+#lights2{
+    position: fixed;
+    height: 150px;
+    bottom: 250px;
+    right: 400px;
+}
+
+#lights3{
+    position: fixed;
+    height: 150px;
+    bottom: 250px;
+    right: 750px;
+}
+
+#lights4{
+    position: fixed;
+    height: 150px;
+    bottom: 250px;
+    left: 400px;
+}
+
+#lights5{
+    position: fixed;
+    height: 150px;
+    bottom: 250px;
+    left: 0px;
+}
+
+#sign-post1{
+    position: fixed;
+    height: 200px;
+    bottom: 215px;
+    right: 150px;
+}
+
+#sign-post2{
+    position: fixed;
+    height: 200px;
+    bottom: 215px;
+    left: 150px;
+}
